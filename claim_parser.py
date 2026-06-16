@@ -84,12 +84,8 @@ if __name__ == "__main__":
     print("================================================================\n")
 
     sample_field_notes = (
-        "Inspected a 2025 Lexus at the scene. Adjuster notes state driver backed directly "
-        "into a concrete loading bay barrier at low speed. The primary collision impact was concentrated "
-        "entirely on the center rear region. Discovered a severely cracked rear bumper casing that requires "
-        "immediate replacement. The right rear taillight assembly casing is shattered, needs a clean swap. "
-        "The trunk lid has a minor dent but can be easily repaired with about 3.5 hours of manual dent puller labor. "
-        "No apparent frame or deep structural layout distortions noted on the undercarriage alignment."
+        "a multi-vehicle collision involving a 2015 Honda Insight with a Moderate Left Front Corner impact region, "
+        "smashed headlight assembly, and bent hood tracking panel."
     )
     
 
