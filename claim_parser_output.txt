@@ -1,0 +1,17 @@
+--- [RAW UNSTRUCTURED APPRAISER STATEMENT INPUT] ---
+a multi-vehicle collision involving a 2015 Honda Insight with a Moderate Left Front Corner impact region, smashed headlight assembly, and bent hood tracking panel.
+
+Processing via cloud inference engine. Please wait...
+
+--- [DETERMINISTIC STRUCTURED JSON SYSTEM OUTPUT] ---
+{
+    "VehicleMake": "Honda",
+    "VehicleModel": "Insight",
+    "Year": 2015,
+    "CollisionType": "Multi-Vehicle",
+    "DamageLocation": "Left Front Corner",
+    "DamageSeverity": "Moderate",
+    "DamageDescription": "Smashed headlight assembly, bent hood tracking panel"
+}
+
+Pipeline Verification: Success! This JSON can now be directly inserted into an SQL database.
