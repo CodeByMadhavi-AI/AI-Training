@@ -1,0 +1,52 @@
+(madhavi_env) PS C:\Users\madha\Madhavi\AI Project\madhavi_workspace> python dual_engine_router.py                                               
+================================================================
+VIJNATRI AI: Day 2 Infrastructure Routing & Triage Sandbox
+================================================================
+
+[Engine 1] Initializing Local Edge Engine (Ollama: qwen2.5:1.5b)...
+-> Local Triage Results: Claim Related=True | Urgency=Expedited
+-> Triage Action: Urgent claim detected. Elevating to cloud reasoning engine...
+
+[Engine 2] Routing to Cloud Inference Engine (Groq: llama-3.1-8b-instant)...
+
+--- [FINAL CLOUD REPAIR ASSESSMENT REPORT] ---
+**Preliminary Appraisal Breakdown:**
+
+* **Roof Structural Frame Assembly:**
+  - Extensive crushing damage along the entire assembly
+  - Potential for significant repair or replacement costs
+* **Front Windshield Layout:**
+  - Completely fractured, rendering the windshield unusable
+  - Replacement cost estimated to be around $1,500 - $3,000
+* **Radiator Mount:**
+  - Fluid leaks detected, indicating potential damage to surrounding components
+  - Repair or replacement costs estimated to be around $500 - $1,500
+* **Other Potential Damage:**
+  - High-speed rollover event may have caused additional damage to:
+    - Body panels
+    - Doors
+    - Quarter panels
+    - Bumpers
+    - Interior components (e.g., dashboard, seats, etc.)
+  - Further inspection and assessment required to determine extent of damage
+
+**Estimated Total Damage Cost:** $3,000 - $6,500 (initial estimate, subject to further inspection and assessment)
+
+**Recommendations:**
+
+* Immediate flatbed towing extraction to prevent further damage
+* Detailed inspection and assessment of the vehicle's condition
+* Development of a comprehensive repair plan and estimate
+=========================================================================================
+
+
+
+(madhavi_env) PS C:\Users\madha\Madhavi\AI Project\madhavi_workspace> python dual_engine_router.py
+================================================================
+VIJNATRI AI: Day 2 Infrastructure Routing & Triage Sandbox
+================================================================
+
+[Engine 1] Initializing Local Edge Engine (Ollama: qwen2.5:1.5b)...
+-> Local Triage Results: Claim Related=False | Urgency=Routine
+-> Triage Action: Text processed as routine or non-claim related. Skipping cloud costs.
+(madhavi_env) PS C:\Users\madha\Madhavi\AI Project\madhavi_workspace> 
